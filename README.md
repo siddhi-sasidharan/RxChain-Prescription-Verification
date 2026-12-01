@@ -99,6 +99,71 @@ Open the local URL printed by Vite, then connect your test wallet to explore the
 
 Screenshots from the working local demonstration will be added for the **Admin, Doctor, Pharmacy, Patient, and QR-code** workflows. They will illustrate real interactions with the development smart contract using example data.
 
+The following screenshots are from the shared RxChain project demonstration (teammate's version). The interface and available features may differ from the code in this repository.
+
+### Role selection
+![Role selection](screenshots/role_selection.png)
+
+### Admin Dashboard
+
+![Admin dashboard](screenshots/admin_dashboard.png)
+
+| Doctor Registration | Pharmacy Registration |
+|---|---|
+| ![Doctor registration](screenshots/doctor_registration.png) | ![Pharmacy registration](screenshots/pharmacy_registration.png) |
+
+### Doctor Dashboard
+
+![Doctor dashboard](screenshots/doctor_dashboard.png)
+
+| Prescription created | QR code generated |
+|---|---|
+| ![Prescription created](screenshots/prescription_created.png) | ![QR code generated](screenshots/qrcode_generated.png) |
+
+| Issued prescriptions | Issued prescriptions-2 |
+|---|---|
+| ![Issued prescription](screenshots/issued_prescription.png) | ![Issued prescription 2](screenshots/issued_prescription2.png) |
+
+**Prescription list (all statuses)**
+
+![All prescriptions](screenshots/all_prescriptions.png)
+
+### Pharmacy Dashboard
+
+![Pharmacy dashboard](screenshots/pharmacy_dashboard.png)
+
+| Prescription lookup | Prescription lookup-2 |
+|---|---|
+| ![Prescription lookup](screenshots/prescription_lookup.png) | ![Prescription lookup 2](screenshots/prescription_lookup2.png) |
+
+| Prescription Verification | Fulfilled Verification |
+|---|---|
+| ![Prescription verification](screenshots/prescription_verification.png) | ![Fulfilled verification](screenshots/fulfilled_verification.png) |
+
+**Tampered Verification (hash mismatch)**
+
+![Tampered verification](screenshots/tampered_verification.png)
+
+### Patient Dashboard
+
+![Patient dashboard](screenshots/patient_dashboard.png)
+
+| Prescription history | Patient prescription |
+|---|---|
+| ![Patient prescription history](screenshots/patient_presc_history.png) | ![Patient prescription](screenshots/patient_prescription.png) |
+
+**A second patient wallet's prescriptions**
+
+![Second patient prescriptions](screenshots/patient2_prescription.png)
+
+| Deactivate doctor | Activate doctor |
+|---|---|
+| ![Deactivate doctor](screenshots/deactivate_doctor.png) | ![Activate doctor](screenshots/activate_doctor.png) |
+
+| Deactivate pharmacy | Activate pharmacy |
+|---|---|
+| ![Deactivate pharmacy](screenshots/deactivate_pharmacy.png) | ![Activate pharmacy](screenshots/activate_pharmacy.png) |
+
 ## Educational purpose
 
 RxChain was developed to make core blockchain concepts easier to understand through a familiar prescription scenario. It demonstrates **contract deployment, wallet interaction, role-controlled state changes, hash-based verification, and blockchain-backed record lookup** in one simple application.
